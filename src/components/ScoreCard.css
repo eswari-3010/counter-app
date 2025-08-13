@@ -1,0 +1,9 @@
+.score-info{
+  background-color: var(--primary-color);
+  height: 200px;
+
+}
+.score{
+  font-size: 50px;
+}
+
